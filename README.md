@@ -25,7 +25,7 @@ g++ -std=c++17 main.cpp -o board.exe
 
 ## Тесты
 
-Скачай [Google Test 1.15.2](https://github.com/google/googletest/releases/tag/v1.15.2). В `GTEST` укажи путь к распакованной папке `googletest` с каталогами `include` и `src`.
+Скачай https://github.com/google/googletest/releases/tag/v1.15.2. В `GTEST` укажи путь к распакованной папке `googletest` с каталогами `include` и `src`.
 
 ```bash
 GTEST="$HOME/Downloads/googletest-1.15.2 (3)/googletest-1.15.2/googletest"
