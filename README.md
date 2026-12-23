@@ -7,7 +7,6 @@
 В Git Bash открой папку проекта и выполни команды.
 
 ```bash
-export PATH="/c/msys64/ucrt64/bin:$PATH"
 g++ -std=c++17 main.cpp -o board.exe
 ./board.exe
 ```
